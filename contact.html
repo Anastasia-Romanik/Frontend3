@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зворотній зв’язок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="brand-container">
+           <img src="https://png.pngtree.com/png-clipart/20211116/original/pngtree-beauty-logo-png-image_6943890.png" alt="Logo" class="logo">
+           <h1 class="brand-name">ARINA COSMOVA</h1>
+        </div>
+
+    <main>
+        <h2>Форма зворотного зв’язку</h2>
+
+        <form>
+            <fieldset>
+                <legend>Персональна інформація</legend>
+                <label>Прізвище та ім’я:<br><input type="text" required></label><br><br>
+                <label>E-mail:<br><input type="email" required></label><br><br>
+                <label>Вік:<br><input type="number" min="10" max="100" required></label>
+            </fieldset>
+
+            <br>
+            <label>Мета зворотнього зв’язку:</label><br>
+            <select>
+                <option>Співпраця</option>
+                <option>Скарга на якість послуги</option>
+                <option>Пропозиція</option>
+                <option>Наявність помилки на сайті</option>
+            </select>
+
+            <br><br>
+            
+            <label for="details-area">Детально:</label><br>
+            <div class="tooltip-wrapper">
+                <textarea id="details-area" maxlength="500" rows="5" cols="70" style="resize:none;"></textarea>
+                <span id="details-tooltip">Вдячні за Ваш час! Конкретизуйте мету звернення, будь ласка.</span>
+            </div>
+
+            <br><br>
+            <label><input type="checkbox" required> Погоджуюсь на обробку персональних даних</label>
+
+            <br><br>
+            <button type="submit">Відправити</button>
+            <button type="reset">Очистити</button>
+        </form>
+
+        <br>
+        <button onclick="window.location.href='index.html'">На головну</button>
+    </main>
+
+    <footer>
+        <p>© 2025 BeautyCare</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

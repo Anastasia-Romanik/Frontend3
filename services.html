@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Послуги косметолога</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <div class="brand-container">
+        <img src="https://png.pngtree.com/png-clipart/20211116/original/pngtree-beauty-logo-png-image_6943890.png" alt="Logo" class="logo">
+        <h1 class="brand-name">ARINA COSMOVA</h1>
+    </div>
+
+    <div id="carousel-wrapper">
+        <img id="carousel-img" src="" alt="Карусель послуг">
+    </div>
+
+    <main class="ser">
+        <h2>Наші послуги</h2>
+        <div class="services">
+
+            <div class="service service-lot" data-name="Догляд за шкірою">
+                <img src="https://cosibella.com.ua/blog/wp-content/uploads/2024/01/1696159883.webp" alt="Догляд">
+                <h3>Консультація з догляду за шкірою</h3>
+                <p>Персональні поради щодо щоденного догляду за обличчям.</p>
+                <p><b>Вартість:</b> 400 грн</p>
+            </div>
+
+            <div class="service service-lot" data-name="Аналіз шкіри">
+                <img src="https://www.gravimed.com.ua/wp-content/uploads/2021/03/chemical-peel.jpg" alt="Пілінг">
+                <h3>Онлайн-аналіз типу шкіри</h3>
+                <p>Отримай індивідуальну консультацію з аналізом стану шкіри.</p>
+                <p><b>Вартість:</b> 500 грн</p>
+            </div>
+
+            <div class="service service-lot" data-name="Підбір косметики">
+                <img src="https://vivatopday.com.ua/wp-content/uploads/2021/07/foto_ideya_makiyazha_na_novyy-god-53.jpg" alt="Макіяж">
+                <h3>Підбір косметики</h3>
+                <p>Допомога у виборі засобів догляду та декоративної косметики.</p>
+                <p><b>Вартість:</b> 350 грн</p>
+            </div>
+
+            <div class="service service-lot" data-name="Проблемна шкіра">
+                <img src="https://eledia.sumy.ua/wp-content/uploads/2022/09/nuzhno-li-idti-k-dermatologu-s-akne-450x350.jpg" alt="Антиакне">
+                <h3>Консультація при проблемній шкірі</h3>
+                <p>Рекомендації щодо лікування акне, постакне та запальних процесів.</p>
+                <p><b>Вартість:</b> 450 грн</p>
+            </div>
+            
+            <div class="service service-lot" data-name="Антивіковий догляд">
+                <img src="https://bloomnails.com.ua/storage/tmp_media/blog_articles/1347/image/card_single_article-w1382-h921-q100-adapt_antivozrastnoj-uhod-za-kozhej-lica.png" alt="Антивіковий">
+                <h3>Антивіковий догляд</h3>
+                <p>Поради з профілактики зморшок, тьмяності шкіри та втрати тонусу.</p>
+                <p><b>Вартість:</b> 600 грн</p>
+            </div>
+        </div>
+        <br>
+        <button onclick="window.location.href='index.html'">На головну</button>
+    </main>
+
+    <div id="myModal" class="modal-overlay">
+        <div class="modal-content">
+            <h3>Перевірка відповідності послуги</h3>
+            <p id="modal-question">Питання...</p>
+            <input type="text" placeholder="Введіть відповідь...">
+            <br>
+            <button id="closeModalBtn">Відправити</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 BeautyCare</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+/* ============================================================
+   ЧАСТИНА 1: ОСНОВНІ СТИЛІ (БЕЗ ЗМІН)
+   ============================================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f7fc;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Header для головної сторінки */
+header {
+    position: relative;
+    background-color: #fff;
+    padding-top: 100px;
+    text-align: center;
+    border-bottom: 2px solid #d8b4f8;
+}
+
+/* --- ШАПКА (BRAND CONTAINER) - ЗАФІКСОВАНА ЗВЕРХУ --- */
+.brand-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    z-index: 10000;
+}
+
+.logo {
+    width: 60px;
+    height: auto;
+}
+
+.brand-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #7b42d1;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+nav { margin-top: 10px; }
+nav a { text-decoration: none; color: #7b42d1; margin: 0 15px; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+
+.meta, .history, .contacts {
+    margin: 30px 40px; padding: 40px; background-color: #fff;
+    border: 1px solid #e2d8f5; border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(123, 66, 209, 0.1);
+}
+
+.meta p, .meta ol { margin: 10px 0px; }
+.meta p:first-of-type::first-letter { color: #c69cff; text-shadow: 2px 2px 4px #a87fe7; font-size: 26px; font-weight: 800; }
+
+.history { transition: transform 0.3s ease; }
+.history:hover { transform: translate(-5px, 5px); }
+
+table { width: 100%; border-collapse: separate; margin-top: 15px; }
+th, td { border: 1px solid #d3c6f3; padding: 10px; text-align: left; }
+th { background-color: #f1e8fc; }
+
+.contacts p { transition: color 0.5s ease 1s, font-weight 0.3s ease 1s; }
+.contacts p:hover { color: rgb(114, 28, 54); font-weight: bold; }
+
+.button { text-align: center; margin: 40px; }
+button {
+    background-color: #7e5ab5; color: #ffff; border: none; padding: 12px 25px;
+    margin: 10px; border-radius: 8px; cursor: pointer; font-size: 15px;
+    transition: background-color 0.3s;
+}
+button:hover { background-color: #9f7fd7; }
+
+footer {
+    text-align: center; background-color: #7b42d1; color: white;
+    padding: 15px 0; margin-top: 20px;
+}
+
+.ser { margin-top: 30px; padding: 30px; text-align: center; }
+h2 { font-size: 26px; margin-bottom: 25px; }
+
+.services { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.service {
+    background-color: #fff; border: 2px dotted #3e8ab6; border-top: 2px solid #5fa8d3;
+    border-radius: 10px; padding: 15px; transition: transform 0.3s ease;
+}
+.service:hover { transform: translateY(-5px); }
+.service img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; transition: filter 0.6s ease; }
+.service img:hover { filter: invert(100%); }
+.service h3 { color: #1e4a68; font-size: 20px; margin: 10px 0; }
+.service p { margin: 6px 0; }
+.service p b { font-weight: 700; font-style: italic; font-size: 18px; line-height: 1.4; }
+a:link { color: #8be78b; text-decoration: none; }
+
+form {
+    display: flex; flex-flow: column nowrap; gap: 20px; background-color: #fff;
+    border: 1px solid #e2d8f5; border-radius: 10px; padding: 30px 40px;
+    box-shadow: 0 3px 6px rgba(123, 66, 209, 0.15); width: 70%; max-width: 600px;
+    margin: 120px auto 50px auto;
+}
+input[type="text"], input[type="email"], input[type="number"], textarea, select {
+    width: 100%; padding: 10px; border: 1px solid #d8b4f8;
+    border-radius: 6px; font-size: 15px; transition: border-color 0.3s ease;
+}
+
+/* ============================================================
+   ЧАСТИНА 2: СТИЛІ ДЛЯ JS ЕЛЕМЕНТІВ (ВИПРАВЛЕНО КАРУСЕЛЬ)
+   ============================================================ */
+
+/* Друкарська машинка */
+#typing-container {
+    min-height: 1.5em; margin-top: 15px; text-align: center; font-family: monospace;
+}
+
+/* --- ГОЛОВНЕ ВИПРАВЛЕННЯ КАРУСЕЛІ --- */
+#carousel-wrapper {
+    /* Відступ зверху, щоб бути під шапкою */
+    margin-top: 0px;
+    margin-bottom: 30px;
+    margin-left: auto;
+    margin-right: auto;
+
+    /* Встановлюємо фіксований розмір БЛОКУ каруселі */
+    width: 600px;
+    height: 350px; /* Висота блоку */
+    max-width: 90%; /* Щоб влазило на мобільні */
+
+    /* Центрування картинки всередині блоку */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Оформлення блоку */
+    background-color: #fff;
+    padding: 10px; /* Невеликий відступ всередині рамки */
+    border-radius: 15px;
+    border: 1px solid #e2d8f5;
+    box-shadow: 0 10px 30px rgba(123, 66, 209, 0.2);
+    
+    position: relative;
+    z-index: 1;
+}
+
+#carousel-img {
+    /* Картинка займає весь доступний простір контейнера */
+    width: 100%;
+    height: 100%;
+    
+    /* НАЙВАЖЛИВІШЕ: contain показує всю картинку без обрізки */
+    object-fit: contain; 
+    
+    border-radius: 10px;
+}
+
+/* Модальне вікно */
+.modal-overlay {
+    display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.6); z-index: 9999;
+    justify-content: center; align-items: center; backdrop-filter: blur(2px);
+}
+.modal-content {
+    background: white; padding: 30px; border-radius: 12px; width: 400px; max-width: 90%;
+    text-align: center; border: 2px solid #7b42d1; box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Підказка */
+.tooltip-wrapper { position: relative; display: block; width: 100%; }
+#details-tooltip {
+    display: none; position: absolute; left: 102%; top: 0; width: 200px;
+    background-color: #333; color: #fff; text-align: center; border-radius: 6px;
+    padding: 8px 12px; font-size: 14px; z-index: 100;
+}
+#details-tooltip::after {
+    content: ""; position: absolute; top: 15px; right: 100%; margin-top: -5px;
+    border-width: 5px; border-style: solid; border-color: transparent #333 transparent transparent;
+}
